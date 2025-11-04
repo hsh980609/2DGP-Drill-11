@@ -41,6 +41,7 @@ def init():
 
     # 소년과 볼 사이에 충돌검사가 필요하다는 정보 추가.
     game_world.add_collision_pair('boy:ball',boy,None)
+    game_world.add_collision_pair('zombie:ball',zombies,None)
     for ball in balls:
         game_world.add_collision_pair('boy:ball',None,ball)
 
