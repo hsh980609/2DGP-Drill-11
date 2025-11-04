@@ -181,6 +181,7 @@ class Boy:
             game_world.add_collision_pair('grass:ball', None, ball)
             # 1초 후 아래 작업이 수행되도록 하기. -> 세밀한 작업을 위해서 필요. 고민해보기. 매우 중요함.
             game_world.add_collision_pair('boy:ball',None, ball)
+            # 소년이 던진 공을 그룹에 추가하여 충돌처리 수행되게 하기.
             game_world.add_collision_pair('zombie:ball',None, ball)
 
     def get_bb(self):

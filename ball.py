@@ -40,7 +40,12 @@ class Ball:
             self.stopped = True
         # 좀비랑 부딪히면 삭제
         elif group == 'zombie:ball':
-            game_world.remove_object(self)
+            if not self.stopped:
+                print(f"날아오는 볼:좀비 충돌")
+                game_world.remove_object(self)
+            else:
+                # print(f"바닥에 볼:좀비 충돌")
+                pass
 
 
 
