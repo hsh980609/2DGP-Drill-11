@@ -43,7 +43,9 @@ def init():
     game_world.add_collision_pair('boy:ball',boy,None)
     for ball in balls:
         game_world.add_collision_pair('boy:ball',None,ball)
+        game_world.add_collision_pair(('zombie:ball'),None,ball)
 
+    # 좀비랑 볼에 대한 충돌검사 필요
     for zombie in zombies:
         game_world.add_collision_pair('zombie:ball',zombie,None)
 
