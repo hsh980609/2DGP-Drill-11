@@ -190,4 +190,7 @@ class Boy:
     def handle_collision(self, group, other):
         if group == 'boy:ball':
             self.ball_count += 1
+        elif group =='boy:zombie':
+            print("소년과 좀비 충돌! 게임 종료")
+            exit()
 
