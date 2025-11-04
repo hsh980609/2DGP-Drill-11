@@ -74,6 +74,7 @@ class Zombie:
                     print("좀비 히트 1 크기 감소")
                     self.width /= 2
                     self.height /= 2
+                    self.y = self.y - 50
 
                 elif self.health == 0:
                     print("좀비 히트 2 소멸")
