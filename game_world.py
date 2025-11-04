@@ -48,7 +48,6 @@ def collide(a, b):
 
     return True
 
-
 collision_pairs = {}
 def add_collision_pair(gruop, a, b):
     if gruop not in collision_pairs:

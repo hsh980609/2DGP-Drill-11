@@ -47,5 +47,3 @@ class Ball:
                 # print(f"바닥에 볼:좀비 충돌")
                 pass
 
-
-

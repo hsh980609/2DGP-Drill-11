@@ -11,7 +11,6 @@ from zombie import Zombie
 
 boy = None
 
-
 def handle_events():
     event_list = get_events()
     for event in event_list:

@@ -79,4 +79,3 @@ class Zombie:
                 elif self.health == 0:
                     print("좀비 히트 2 소멸")
                     game_world.remove_object(self)
-
