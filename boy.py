@@ -175,7 +175,7 @@ class Boy:
     def fire_ball(self):
         if self.ball_count > 0:
             self.ball_count -= 1
-            ball = Ball(self.x + 20, self.y + 20, self.face_dir * 15)
+            ball = Ball(self.x + 30, self.y + 20, self.face_dir * 15)
             # ball = Ball(self.x + self.face_dir * 40, self.y + 100, self.face_dir * 15)
             game_world.add_object(ball, 1)
             game_world.add_collision_pair('grass:ball', None, ball)
