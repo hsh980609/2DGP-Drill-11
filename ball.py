@@ -38,6 +38,9 @@ class Ball:
             game_world.remove_object(self)
         elif group == 'grass:ball':
             self.stopped = True
+        # 좀비랑 부딪히면 삭제
+        elif group == 'zombie:ball':
+            game_world.remove_object(self)
 
 
 
